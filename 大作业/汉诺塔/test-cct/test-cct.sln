@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "test-cct", "test-cct\test-cct.vcxproj", "{D709797B-464B-4BD3-BA4E-F4CD3EF46787}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Debug|x64.ActiveCfg = Debug|x64
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Debug|x64.Build.0 = Debug|x64
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Debug|x86.ActiveCfg = Debug|Win32
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Debug|x86.Build.0 = Debug|Win32
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Release|x64.ActiveCfg = Release|x64
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Release|x64.Build.0 = Release|x64
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Release|x86.ActiveCfg = Release|Win32
+		{D709797B-464B-4BD3-BA4E-F4CD3EF46787}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {29553226-31DB-4EE4-B645-F8FD799EAFA2}
+	EndGlobalSection
+EndGlobal

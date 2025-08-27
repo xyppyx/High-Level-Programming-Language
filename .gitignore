@@ -1,0 +1,52 @@
+# Visual Studio 生成的文件和文件夹
+.vs/
+*.VC.db
+*.VC.opendb
+
+# 编译输出
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.exp
+*.log
+*.tmp
+*.bak
+*.cache
+*.ilk
+*.tlh
+*.tli
+
+# 用户和解决方案相关的临时文件
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 其他临时文件
+*.ncb
+*.aps
+*.opendb
+*.dbmdl
+
+# VS Code 配置文件夹
+.vscode/
+
+# 其他常见忽略项
+*.manifest
+*.idb
+*.pch
+*.res
+
+# 不需要的包和输出
+*.bin
+*.out
+
+# 自动生成的文件夹
+GeneratedFiles/
